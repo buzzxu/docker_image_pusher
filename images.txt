@@ -19,7 +19,8 @@ buzzxu/docker-ci:node
 buzzxu/docker-ci:node-22
 buzzxu/docker-ci:node-16
 buzzxu/docker-ci:node-taro
-bitnami/consul:latest
+ mysql:8
+ mysql:9
 --platform linux/arm64/v8 eclipse-temurin:21-jdk
 --platform=linux/arm64/v8 nginx:latest
 --platform=linux/arm64/v8 mysql:8
