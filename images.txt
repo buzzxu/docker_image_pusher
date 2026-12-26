@@ -26,6 +26,8 @@ buzzxu/docker-ci:node-taro
 --platform=linux/arm64/v8 mysql:8
 --platform=linux/arm64 minio/minio:latest
 --platform=linux/arm64/v8 redis:8
+xuxueli/xxl-job-admin:2.3.1
+xuxueli/xxl-job-admin:3.5.0
 #打包使用
 #moby/buildkit:buildx-stable-1
 #tonistiigi/binfmt
